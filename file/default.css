@@ -1,0 +1,223 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000016; /* match canvas dark blue background */
+  color: white;
+  font-size: 14px;
+  font-family: sans-serif;
+  overflow: auto;
+}
+a {
+  color: white;
+  font-size: 14px;
+}
+#main {
+  width: 100%;
+}
+#wrap {
+  position: relative;
+  margin: 0 auto;
+  width: 1100px;
+  height: 680px;
+  margin-top: 10px;
+}
+#text {
+  width: 272px;
+  height: 560px;
+  left: 188px;
+  top: 80px;
+  position: absolute;
+}
+#code {
+  display: none;
+  color: rgb(196, 255, 255);
+  font-size: 16px;
+  margin-top: 70px;
+  line-height: 25px;
+  font-size: larger;
+  font-weight: bolder;
+}
+#clock-box {
+  position: absolute;
+  left: 60px;
+  top: 550px;
+  font-size: 28px;
+  display: none;
+}
+#clock-box a {
+  font-size: 28px;
+  text-decoration: none;
+}
+#clock {
+  margin-left: 48px;
+}
+#clock .digit {
+  font-size: 64px;
+}
+#canvas {
+  margin: 0 auto;
+  width: 1100px;
+  height: 680px;
+}
+#error {
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 60px;
+  display: none;
+}
+.hand {
+  cursor: pointer;
+}
+.say {
+  margin-left: 5px;
+}
+.space {
+  margin-right: 150px;
+}
+
+#message-box{
+  position: absolute;
+  margin-top:450px;
+  font-size: 25px;
+  font-family: monospace;
+
+}
+
+/* Start button styling */
+#start-button-wrapper {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
+
+#start-button {
+  padding: 14px 32px;
+  border-radius: 999px;
+  border: 2px solid #ff7bd8;
+  background: linear-gradient(135deg, #ff7bd8, #ffc95e);
+  color: #1b0b1f;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 123, 216, 0.7);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+#start-button:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 0 30px rgba(255, 200, 120, 0.9);
+  filter: brightness(1.1);
+}
+
+#start-button:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 0 14px rgba(255, 123, 216, 0.6);
+}
+
+/* Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 12px;
+    overflow-x: hidden;
+  }
+
+  #wrap {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    margin-top: 0;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+
+  #text {
+    position: relative;
+    width: 90%;
+    height: auto;
+    left: 0;
+    top: 0;
+    margin: 0 auto;
+    padding: 20px 10px;
+    z-index: 10;
+  }
+
+  #code {
+    font-size: 14px;
+    line-height: 22px;
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  #canvas {
+    width: 100% !important;
+    height: 50vh !important;
+    max-height: 400px;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  #clock-box {
+    position: relative;
+    left: 0;
+    top: 0;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  #clock {
+    margin-left: 0;
+  }
+
+  #clock .digit {
+    font-size: 32px;
+  }
+
+  #clock-box a {
+    font-size: 16px;
+  }
+
+  #start-button {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+
+  .say {
+    margin-left: 0;
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  #message-box {
+    position: relative;
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+  }
+}
+
+/* Extra small devices */
+@media screen and (max-width: 480px) {
+  #code {
+    font-size: 13px;
+    line-height: 20px;
+  }
+
+  #start-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  #clock-box {
+    font-size: 14px;
+  }
+
+  #clock .digit {
+    font-size: 24px;
+  }
+}
